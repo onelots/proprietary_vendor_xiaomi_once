@@ -9,6 +9,65 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+    name: "libsystemcontrol_jni",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsystemcontrol_jni.so",
+            ],
+            shared_libs: [
+                "vendor.amlogic.hardware.systemcontrol@1.0",
+                "libsystemcontrolclient",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsystemcontrolclient",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsystemcontrolclient.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "vendor.amlogic.hardware.systemcontrol@1.0",
+                "libbase",
+                "libhidlbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libtee_load_video_fw",
     owner: "xiaomi",
     strip: {
