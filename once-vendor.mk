@@ -20,7 +20,10 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     keystore.amlogic \
+    libamavutils \
     libkeymaster_messages-v28 \
+    liboemcrypto_vendor \
+    libsecmem \
     libtee_load_video_fw \
     tee-supplicant \
     tee_preload_fw
