@@ -20,6 +20,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/once/proprietary/vendor/lib/teetz/e043cde0-61d0-11e5-9c260002a5d5c51b.ta:$(TARGET_COPY_OUT_VENDOR)/lib/teetz/e043cde0-61d0-11e5-9c260002a5d5c51b.ta
 
 PRODUCT_PACKAGES += \
+    keystore.amlogic \
+    libkeymaster_messages-v28 \
     libsystemcontrol_jni \
     libsystemcontrolclient \
     libtee_load_video_fw \
